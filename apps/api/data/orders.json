@@ -1,0 +1,42 @@
+[
+  {
+    "id": "o202604297124",
+    "title": "电动恐龙玩具按键后不发声，灯偶尔闪一下",
+    "user": "演示用户",
+    "repairer": "待匹配维修师",
+    "amount": 150,
+    "status": "需求已提交",
+    "afterSale": "无",
+    "createdAt": "2026-04-29"
+  },
+  {
+    "id": "o202604001",
+    "title": "电动恐龙玩具灯光不亮",
+    "user": "李同学",
+    "repairer": "阿泽电子玩具维修",
+    "amount": 88,
+    "status": "报价待确认",
+    "afterSale": "无",
+    "createdAt": "2026-04-22"
+  },
+  {
+    "id": "o202604002",
+    "title": "手办断件修复与补色",
+    "user": "陈同学",
+    "repairer": "模型手作工坊",
+    "amount": 156,
+    "status": "维修中",
+    "afterSale": "无",
+    "createdAt": "2026-04-24"
+  },
+  {
+    "id": "o202604003",
+    "title": "潮玩底座灯光改造",
+    "user": "小许",
+    "repairer": "潮玩养护站",
+    "amount": 220,
+    "status": "已完成",
+    "afterSale": "用户已评价",
+    "createdAt": "2026-04-25"
+  }
+]

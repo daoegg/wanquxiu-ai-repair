@@ -1,0 +1,669 @@
+:root {
+  --bg: #f7f3ea;
+  --panel: #fffaf1;
+  --card: rgba(255, 255, 255, 0.78);
+  --text: #241a12;
+  --muted: #76685b;
+  --line: rgba(56, 39, 22, 0.12);
+  --primary: #ff7a1a;
+  --primary-dark: #c84f0b;
+  --green: #3b8f5a;
+  --shadow: 0 24px 80px rgba(71, 45, 18, 0.12);
+  --radius: 28px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(255, 122, 26, 0.24), transparent 34rem),
+    radial-gradient(circle at top right, rgba(255, 207, 117, 0.36), transparent 28rem),
+    var(--bg);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.hero {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 26px 24px 56px;
+}
+
+.nav,
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brandMark {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  color: white;
+  background: linear-gradient(135deg, #ff7a1a, #ffb000);
+  box-shadow: 0 14px 30px rgba(255, 122, 26, 0.28);
+  font-weight: 900;
+}
+
+.brand strong {
+  display: block;
+  font-size: 18px;
+}
+
+.brand span,
+.muted {
+  color: var(--muted);
+}
+
+.navLinks {
+  display: flex;
+  gap: 18px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.navLinks a:hover {
+  color: var(--primary-dark);
+}
+
+.heroContent {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  align-items: center;
+  gap: 48px;
+  min-height: 560px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--primary-dark);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0;
+  max-width: 760px;
+  font-size: clamp(42px, 8vw, 76px);
+  line-height: 1.02;
+  letter-spacing: -0.06em;
+}
+
+.heroDesc {
+  max-width: 640px;
+  margin: 24px 0 0;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.heroActions,
+.formActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.primaryBtn {
+  color: white;
+  background: linear-gradient(135deg, var(--primary), #ffb000);
+  box-shadow: 0 16px 32px rgba(255, 122, 26, 0.28);
+}
+
+.secondaryBtn {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--line);
+}
+
+.buttonReset {
+  border: 0;
+  cursor: pointer;
+}
+
+.buttonReset:disabled {
+  cursor: not-allowed;
+  opacity: 0.62;
+}
+
+.phoneMock {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 18px;
+  min-height: 520px;
+  padding: 56px 24px 24px;
+  border: 10px solid #241a12;
+  border-radius: 44px;
+  background: linear-gradient(180deg, #fffdf8, #fff2da);
+  box-shadow: var(--shadow);
+}
+
+.phoneTop {
+  position: absolute;
+  top: 18px;
+  left: 50%;
+  width: 96px;
+  height: 8px;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: #241a12;
+}
+
+.miniCard {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.82);
+}
+
+.miniCard.active {
+  color: white;
+  background: linear-gradient(135deg, #241a12, #5b3721);
+}
+
+.miniCard span,
+.infoCard span,
+.wideCard span {
+  display: block;
+  margin-bottom: 10px;
+  color: inherit;
+  opacity: 0.7;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.miniCard strong {
+  line-height: 1.5;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 60px;
+}
+
+.apiBanner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 22px;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.68);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.apiBanner span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #e0aa40;
+}
+
+.apiBanner.online span {
+  background: var(--green);
+}
+
+.apiBanner.offline span {
+  background: #d94d35;
+}
+
+.section {
+  margin: 28px 0;
+  padding: 34px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 250, 241, 0.72);
+  box-shadow: 0 18px 60px rgba(65, 42, 20, 0.08);
+  backdrop-filter: blur(16px);
+}
+
+.gridSection,
+.formLayout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 26px;
+  align-items: start;
+}
+
+.sectionHeading h2 {
+  margin: 0;
+  font-size: clamp(26px, 3vw, 42px);
+  letter-spacing: -0.04em;
+}
+
+.sectionHeading p:not(.eyebrow) {
+  margin: 14px 0 0;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.compact {
+  max-width: 720px;
+  margin-bottom: 24px;
+}
+
+.stickyHeading {
+  position: sticky;
+  top: 20px;
+}
+
+.statsGrid,
+.cardGrid,
+.caseGrid,
+.diagnosisGrid {
+  display: grid;
+  gap: 16px;
+}
+
+.statsGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.statCard,
+.formCard,
+.infoCard,
+.wideCard,
+.repairerCard,
+.caseCard,
+.emptyState {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.76);
+  box-shadow: 0 12px 36px rgba(68, 44, 18, 0.06);
+}
+
+.statCard {
+  padding: 20px;
+}
+
+.statCard span,
+.statCard small {
+  display: block;
+  color: var(--muted);
+}
+
+.statCard strong {
+  display: block;
+  margin: 10px 0;
+  font-size: 30px;
+  letter-spacing: -0.04em;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.timelineItem {
+  min-height: 190px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: white;
+}
+
+.timelineIndex {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  color: white;
+  background: #241a12;
+  font-weight: 900;
+}
+
+.timelineItem h3,
+.repairerCard h3,
+.caseCard h3 {
+  margin: 0 0 10px;
+}
+
+.timelineItem p,
+.repairerCard p,
+.caseCard p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.featureList,
+.tagList,
+.metricRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.featureList {
+  margin-top: 18px;
+}
+
+.featureList span,
+.tagList span,
+.statusPill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 0 10px;
+  border-radius: 999px;
+  color: var(--primary-dark);
+  background: rgba(255, 122, 26, 0.1);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.formCard {
+  display: grid;
+  gap: 16px;
+  padding: 24px;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 14px 16px;
+  outline: none;
+  color: var(--text);
+  background: #fffdf8;
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: rgba(255, 122, 26, 0.52);
+  box-shadow: 0 0 0 4px rgba(255, 122, 26, 0.1);
+}
+
+.twoColumns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.uploadBox {
+  padding: 18px;
+  border: 1px dashed rgba(200, 79, 11, 0.34);
+  border-radius: 20px;
+  background: rgba(255, 122, 26, 0.08);
+}
+
+.uploadBox p,
+.errorText,
+.warningText {
+  margin: 8px 0 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.errorText,
+.warningText {
+  color: #b13a22;
+}
+
+.diagnosisGrid {
+  grid-template-columns: 1fr 1fr;
+}
+
+.infoCard,
+.wideCard,
+.emptyState {
+  padding: 22px;
+}
+
+.wideCard {
+  grid-column: 1 / -1;
+}
+
+.cardHeader,
+.repairerTop,
+.metricRow,
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.cardHeader small {
+  color: var(--green);
+  font-weight: 800;
+}
+
+.cleanList {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.messageBox {
+  padding: 18px;
+  border-radius: 18px;
+  background: #fff7e7;
+  color: #4e3727;
+  line-height: 1.8;
+}
+
+.cardGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.repairerCard {
+  padding: 22px;
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 52px;
+  height: 52px;
+  border-radius: 18px;
+  color: white;
+  background: linear-gradient(135deg, #241a12, #7c4f32);
+  font-weight: 900;
+}
+
+.metricRow {
+  justify-content: flex-start;
+  margin: 16px 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 860px;
+}
+
+th,
+td {
+  padding: 16px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.caseGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.caseCard {
+  overflow: hidden;
+}
+
+.caseImageMock {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 150px;
+  background: linear-gradient(135deg, #2c1e13, #9a5f34);
+}
+
+.caseImageMock span {
+  display: grid;
+  place-items: center;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 900;
+  border-right: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.caseBody {
+  padding: 20px;
+}
+
+.caseBody small {
+  color: var(--primary-dark);
+  font-weight: 900;
+}
+
+.footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 34px 24px 44px;
+  color: var(--muted);
+}
+
+.footer strong {
+  color: var(--text);
+}
+
+.footer p {
+  margin: 6px 0 0;
+}
+
+@media (max-width: 940px) {
+  .heroContent,
+  .gridSection,
+  .formLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .phoneMock {
+    min-height: auto;
+  }
+
+  .statsGrid,
+  .timeline,
+  .cardGrid,
+  .caseGrid,
+  .diagnosisGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stickyHeading {
+    position: static;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero,
+  main {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .nav,
+  .navLinks,
+  .footer,
+  .twoColumns {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .section {
+    padding: 22px;
+  }
+
+  .statsGrid,
+  .timeline,
+  .cardGrid,
+  .caseGrid,
+  .diagnosisGrid,
+  .twoColumns {
+    grid-template-columns: 1fr;
+  }
+
+  .wideCard {
+    grid-column: auto;
+  }
+}
